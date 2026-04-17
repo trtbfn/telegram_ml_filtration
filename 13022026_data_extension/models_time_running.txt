@@ -1,0 +1,185 @@
+Done. In LM Studio logs, search for: LMSTUDIO_PARAM_CHECK and the run_id above.      
+(.venv) PS F:\repos\telegram_ml_tldr> python F:\repos\telegram_ml_tldr\13022026_data_extension\classify_with_model.py qwen/qwen3-next-80b                                 
+======================================================================
+  Model:  qwen/qwen3-next-80b
+  Input:  F:\repos\telegram_ml_tldr\13022026_data_extension\enriched_data_without_fewshots.parquet
+  Output: F:\repos\telegram_ml_tldr\13022026_data_extension\classified_qwen_qwen3-next-80b.parquet
+======================================================================
+System prompt: 535 chars
+Few-shot examples: 6
+Loaded 5006 posts
+
+Testing API connection...
+API ok, test response: 'hello'
+
+Classifying from index 0...
+
+Classifying:  15%|████▎                        | 745/5006 [38:52<3:42:18,  3.13s/it] 
+Traceback (most recent call last):
+  File "F:\repos\telegram_ml_tldr\13022026_data_extension\classify_with_model.py", line 223, in <module>
+    classify(args.model)
+  File "F:\repos\telegram_ml_tldr\13022026_data_extension\classify_with_model.py", line 188, in classify
+    response = call_api(messages, model_name)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\repos\telegram_ml_tldr\13022026_data_extension\classify_with_model.py", line 77, in call_api
+    response = requests.post(LMSTUDIO_API_URL, json=payload, timeout=60)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\repos\telegram_ml_tldr\.venv\Lib\site-packages\requests\api.py", line 115, in post
+    return request("post", url, data=data, json=json, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\repos\telegram_ml_tldr\.venv\Lib\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\repos\telegram_ml_tldr\.venv\Lib\site-packages\requests\sessions.py", line 589, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\repos\telegram_ml_tldr\.venv\Lib\site-packages\requests\sessions.py", line 703, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\repos\telegram_ml_tldr\.venv\Lib\site-packages\requests\adapters.py", line 644, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "F:\repos\telegram_ml_tldr\.venv\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "F:\repos\telegram_ml_tldr\.venv\Lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "F:\repos\telegram_ml_tldr\.venv\Lib\site-packages\urllib3\connection.py", line 565, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lazinessismyally\.pyenv\pyenv-win\versions\3.12.0\Lib\http\client.py", line 1411, in getresponse
+  File "F:\repos\telegram_ml_tldr\.venv\Lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "F:\repos\telegram_ml_tldr\.venv\Lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "F:\repos\telegram_ml_tldr\.venv\Lib\site-packages\urllib3\connection.py", line 565, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lazinessismyally\.pyenv\pyenv-win\versions\3.12.0\Lib\http\client.py", line 1411, in getresponse
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "F:\repos\telegram_ml_tldr\.venv\Lib\site-packages\urllib3\connectionpool.py", line 534, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "F:\repos\telegram_ml_tldr\.venv\Lib\site-packages\urllib3\connection.py", line 565, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lazinessismyally\.pyenv\pyenv-win\versions\3.12.0\Lib\http\client.py", line 1411, in getresponse
+ line 534, in _make_request
+    response = conn.getresponse()
+               ^^^^^^^^^^^^^^^^^^
+  File "F:\repos\telegram_ml_tldr\.venv\Lib\site-packages\urllib3\connection.py", line 565, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lazinessismyally\.pyenv\pyenv-win\versions\3.12.0\Lib\http\client.py", line 1411, in getresponse
+               ^^^^^^^^^^^^^^^^^^
+  File "F:\repos\telegram_ml_tldr\.venv\Lib\site-packages\urllib3\connection.py", line 565, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lazinessismyally\.pyenv\pyenv-win\versions\3.12.0\Lib\http\client.py", line 1411, in getresponse
+e 565, in getresponse
+    httplib_response = super().getresponse()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lazinessismyally\.pyenv\pyenv-win\versions\3.12.0\Lib\http\client.py", line 1411, in getresponse
+    response.begin()
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lazinessismyally\.pyenv\pyenv-win\versions\3.12.0\Lib\http\client.py", line 1411, in getresponse
+    response.begin()
+  File "C:\Users\lazinessismyally\.pyenv\pyenv-win\versions\3.12.0\Lib\http\client.py    response.begin()
+  File "C:\Users\lazinessismyally\.pyenv\pyenv-win\versions\3.12.0\Lib\http\client.py  File "C:\Users\lazinessismyally\.pyenv\pyenv-win\versions\3.12.0\Lib\http\client.py", line 324, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lazinessismyally\.pyenv\pyenv-win\versions\3.12.0\Lib\http\client.py", line 285, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\lazinessismyally\.pyenv\pyenv-win\versions\3.12.0\Lib\socket.py", line 707, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt                     python F:\repos\telegram_ml_tldr\13022026_data_extension\classify_with_model.py qwen/qwen3-next-80b
+======================================================================
+  Model:  qwen/qwen3-next-80b
+  Input:  F:\repos\telegram_ml_tldr\13022026_data_extension\enriched_data_without_fewshots.parquet
+  Output: F:\repos\telegram_ml_tldr\13022026_data_extension\classified_qwen_qwen3-next-80b.parquet
+======================================================================
+System prompt: 535 chars
+Few-shot examples: 6
+Loaded 5006 posts
+Found checkpoint with 725/5006 done. Continue? (y/n): y
+Resuming from index 725
+
+Testing API connection...
+API ok, test response: 'hello'
+
+Classifying from index 725...
+
+Classifying: 100%|████████████████████████████| 4281/4281 [4:43:09<00:00,  3.97s/it] 
+
+Saved to: F:\repos\telegram_ml_tldr\13022026_data_extension\classified_qwen_qwen3-next-80b.parquet
+
+======================================================================
+RESULTS
+======================================================================
+  other: 3642 (72.8%)
+  tldr: 1364 (27.2%)
+
+  Truncated: 1, Context overflow: 0
+======================================python F:\repos\telegram_ml_tldr\13022026_data_extension\classify_with_model.py nousresearch/hermes-4-70b                           
+======================================================================
+  Model:  nousresearch/hermes-4-70b
+  Input:  F:\repos\telegram_ml_tldr\13022026_data_extension\enriched_data_without_fewshots.parquet
+  Output: F:\repos\telegram_ml_tldr\13022026_data_extension\classified_nousresearch_hermes-4-70b.parquet
+======================================================================
+System prompt: 535 chars
+Few-shot examples: 6
+Loaded 5006 posts
+
+Testing API connection...
+API ok, test response: 'hello'
+
+Classifying from index 0...
+
+Classifying: 100%|███████████████████████████| 5006/5006 [11:15:20<00:00,  8.09s/it]
+
+Saved to: F:\repos\telegram_ml_tldr\13022026_data_extension\classified_nousresearch_hermes-4-70b.parquet
+
+======================================================================
+RESULTS
+======================================================================
+  other: 3606 (72.0%)
+  tldr: 1400 (28.0%)
+
+  Truncated: 1, Context overflow: 0
+======================================================================
+(.venv) PS F:\repos\telegram_ml_tldr> 
+[notice] To update, run: python.exe -m pip install --upgrade pip
+(.venv) PS F:\repos\telegram_ml_tldr> python F:\repos\telegram_ml_tldr\13022026_data_extension\classify_with_model.py zai-org/glm-4.7-flash
+======================================================================
+  Model:  zai-org/glm-4.7-flash
+  Input:  F:\repos\telegram_ml_tldr\13022026_data_extension\enriched_data_without_fewshots.parquet
+  Output: F:\repos\telegram_ml_tldr\13022026_data_extension\classified_zai-org_glm-4.7-flash.parquet
+======================================================================
+System prompt: 535 chars
+Few-shot examples: 6
+Loaded 5006 posts
+
+Testing API connection...
+API ok, test response: 'hello'
+
+Classifying from index 0...
+
+Classifying: 100%|██████████████████████████████| 5006/5006 [32:38<00:00,  2.56it/s]
+
+Saved to: F:\repos\telegram_ml_tldr\13022026_data_extension\classified_zai-org_glm-4.7-flash.parquet
+
+======================================================================
+RESULTS
+======================================================================
+  other: 3667 (73.3%)
+  tldr: 1339 (26.7%)
+
+  Truncated: 1, Context overflow: 0
+======================================================================
+(.venv) PS F:\repos\telegram_ml_tldr> 

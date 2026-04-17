@@ -1,0 +1,101 @@
+
+(.venv) PS F:\repos\telegram_ml_tldr> & f:/repos/telegram_ml_tldr/.venv/Scripts/python.exe f:/repos/telegram_ml_tldr/10312025_gpt_classfication_test/classfiy_labeled_posts_v2.py                                                                                               
+================================================================================
+POST CLASSIFICATION WITH LM STUDIO - V2 (IMPROVED PROMPT)
+Comparing Model Predictions vs Manual Labels
+================================================================================
+Model: qwen/qwen3-30b-a3b-2507
+API: http://127.0.0.1:1234/v1/chat/completions
+Input: F:\repos\telegram_ml_tldr\10312025_gpt_classfication_test\labeled_posts_corrected.csv
+Output: F:\repos\telegram_ml_tldr\10312025_gpt_classfication_test\labeled_posts_with_predictions_v2.csv
+================================================================================
+
+[1/4] Loading data...
+Loaded 5012 posts with manual labels
+
+Existing Label Distribution:
+  other: 4,095 (81.70%)
+  tldr: 917 (18.30%)
+
+[2/4] Testing API connection...
+API test successful! Response: 'hello'
+
+[3/4] Classifying posts (starting from index 0)...
+This may take a while. Progress will be saved periodically.
+
+Classifying: 100%|███████████████████████████████████████████████████████████████████████████████| 5012/5012 [3:22:50<00:00,  2.43s/it] 
+
+[4/4] Saving results...
+
+Processing Statistics:
+  Posts truncated: 1 (0.02%)
+  Context overflows: 0
+
+Saved CSV to: F:\repos\telegram_ml_tldr\10312025_gpt_classfication_test\labeled_posts_with_predictions_v2.csv
+Saved Parquet to: F:\repos\telegram_ml_tldr\10312025_gpt_classfication_test\labeled_posts_with_predictions_v2.parquet
+Checkpoint file removed
+
+================================================================================
+CLASSIFICATION SUMMARY
+================================================================================
+
+Manual Label Distribution:
+  other: 4,095 (81.70%)
+  tldr: 917 (18.30%)
+
+Model Prediction Distribution:
+  other: 3,182 (63.49%)
+  tldr: 1,830 (36.51%)
+
+================================================================================
+ACCURACY METRICS
+================================================================================
+
+Overall Accuracy: 3,797/5,012 (75.76%)
+
+Confusion Matrix:
+----------------------------------------
+Predicted  other  tldr   All
+Actual
+other       3031  1064  4095
+tldr         151   766   917
+All         3182  1830  5012
+
+Per-Class Metrics:
+----------------------------------------
+other:
+  Correct: 3031/4095 (74.02%)
+tldr:
+  Correct: 766/917 (83.53%)
+
+================================================================================
+MISCLASSIFICATIONS
+================================================================================
+================================================================================
+Total misclassified: 1215
+
+Misclassification breakdown:
+Total misclassified: 1215
+
+Misclassification breakdown:
+Misclassification breakdown:
+  Manual: 'other' -> Model: 'tldr': 1064 posts
+  Manual: 'tldr' -> Model: 'other': 151 posts
+  Manual: 'other' -> Model: 'tldr': 1064 posts
+  Manual: 'tldr' -> Model: 'other': 151 posts
+
+
+Results saved to: F:\repos\telegram_ml_tldr\10312025_gpt_classfication_test\labeled_posts_with_predictions_v2.csv
+Results saved to: F:\repos\telegram_ml_tldr\10312025_gpt_classfication_test\labeled_posts_with_predictions_v2.csv
+
+================================================================================
+
+================================================================================
+
+================================================================================
+
+================================================================================
+COMPARISON WITH V1 RESULTS
+
+================================================================================
+COMPARISON WITH V1 RESULTSprefvelance

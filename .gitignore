@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local credentials
+mldigest/bot_config.txt
+.env
+.env.*
+
+# Local runtime artifacts
+mldigest/ml_feed.db

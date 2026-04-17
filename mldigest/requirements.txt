@@ -1,0 +1,9 @@
+# Core dependencies for ML Telegram Feed system
+httpx[http2]>=0.24.0
+selectolax>=0.3.0
+python-telegram-bot>=20.0
+orjson>=3.9.0
+
+# Optional: for parquet support in scrape_tme_parquet.py
+pandas>=2.0.0
+fastparquet>=2023.0.0

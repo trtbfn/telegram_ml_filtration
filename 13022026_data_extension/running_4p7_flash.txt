@@ -1,0 +1,32 @@
+(.venv) PS F:\repos\telegram_ml_tldr> python F:\repos\telegram_ml_tldr\02122025_esitmation\classify_posts_all.py
+======================================================================
+  Model:  zai-org/glm-4.7-flash
+  Input:  F:\repos\telegram_ml_tldr\02122025_esitmation\posts_all.parquet
+  Output: F:\repos\telegram_ml_tldr\02122025_esitmation\posts_all_classified_glm-4.7-flash.parquet
+======================================================================
+System prompt: 535 chars
+Few-shot examples: 6
+Loaded 43188 posts
+Found checkpoint with 1081/43188 done. Continue? (y/n): n
+
+Testing API connection...
+API ok, test response: 'hello'
+
+Classifying from index 0...
+
+Classifying:  64%|██████████████████████████████████████████████████████████▋                                 | 27530/43188 [3:06:16<2:18:35,  1.88it/s] 
+  [!] Invalid at idx 27530: '1. ты не умеешь шутить'
+Classifying: 100%|██████████████████████████████████████████████████████████████████████████████████████████████| 43188/43188 [4:49:57<00:00,  2.48it/s] 
+
+Saved to: F:\repos\telegram_ml_tldr\02122025_esitmation\posts_all_classified_glm-4.7-flash.parquet
+
+======================================================================
+RESULTS
+======================================================================
+  other: 31880 (73.8%)
+  tldr: 11307 (26.2%)
+  invalid: 1 (0.0%)
+
+  Invalid: 1
+======================================================================
+(.venv) PS F:\repos\telegram_ml_tldr> 

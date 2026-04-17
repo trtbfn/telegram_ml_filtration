@@ -1,0 +1,106 @@
+Не обращай внимание на v1 только на v2 и на сравнение v1 с v2, поскольку я не менял промпт с прошлого сравнения 
+
+4/4] Saving results...
+
+Processing Statistics:
+  Posts truncated: 1 (0.08%)
+  Context overflows: 0
+
+Saved CSV to: F:\repos\telegram_ml_tldr\10312025_gpt_classfication_test\labeled_posts_with_predictions_v2_hermes.csv
+Saved Parquet to: F:\repos\telegram_ml_tldr\10312025_gpt_classfication_test\labeled_posts_with_predictions_v2_hermes.parquet
+Checkpoint file removed
+
+================================================================================
+CLASSIFICATION SUMMARY
+================================================================================
+
+Manual Label Distribution:
+  other: 1,064 (87.57%)
+  tldr: 151 (12.43%)
+
+Model Prediction Distribution:
+  other: 795 (65.43%)
+  tldr: 397 (32.67%)
+  unknown: 23 (1.89%)
+
+================================================================================
+ACCURACY METRICS
+================================================================================
+
+Overall Accuracy: 686/1,215 (56.46%)
+
+Confusion Matrix:
+----------------------------------------
+Predicted  other  tldr  unknown   All
+Actual
+other        666   377       21  1064
+tldr         129    20        2   151
+All          795   397       23  1215
+
+Per-Class Metrics:
+----------------------------------------
+other:
+  Correct: 666/1064 (62.59%)
+tldr:
+  Correct: 20/151 (13.25%)
+
+================================================================================
+MISCLASSIFICATIONS
+================================================================================
+Total misclassified: 529
+
+Misclassification breakdown:
+  Manual: 'other' -> Model: 'tldr': 377 posts
+  Manual: 'other' -> Model: 'unknown': 21 posts
+  Manual: 'tldr' -> Model: 'other': 129 posts
+  Manual: 'tldr' -> Model: 'unknown': 2 posts
+
+Results saved to: F:\repos\telegram_ml_tldr\10312025_gpt_classfication_test\labeled_posts_with_predictions_v2_hermes.csv
+
+================================================================================
+
+================================================================================
+COMPARISON WITH V1 RESULTS
+================================================================================
+
+Overall Accuracy:
+  V1: 67.34%
+  V2: 56.46%
+  Change: -10.88%
+
+False Positives (other→tldr):
+  V1: 1,570
+  V2: 377
+  Change: -1,193 (-76.0%)
+
+Precision for 'tldr' class:
+  V1: 35.12%
+  V2: 5.04%
+  Change: -30.09%
+(.venv) PS F:\repos\telegram_ml_tldr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
